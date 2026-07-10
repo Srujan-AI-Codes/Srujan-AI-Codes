@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi 👋, I'm Srujan Parasa
 
-<!--
-**Srujan-AI-Codes/Srujan-AI-Codes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech CSE (Artificial Intelligence & Machine Learning) Student
 
-Here are some ideas to get you started:
+## 🚀 About Me
+- 🌱 Currently learning Python, C Programming, Git & GitHub
+- 🤖 Exploring Artificial Intelligence & Machine Learning
+- 💻 Interested in Software Development and Open Source
+- 📚 Passionate about building projects and learning new technologies
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Skills
+- C
+- Python
+- Git
+- GitHub
+
+## 🎯 Current Goals
+- 🚀 Build real-world projects
+- 📖 Master Data Structures & Algorithms
+- 🤝 Contribute to Open Source
+- 🧠 Learn AI & Machine Learning
+- 💼 Become a Software & AI Engineer
+
+## 📫 Connect with Me
+- LinkedIn: https://www.linkedin.com/in/srujan-parasa-4a8aa2387
+
+⭐ *"Code. Learn. Build. Repeat."*
